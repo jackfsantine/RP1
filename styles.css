@@ -151,7 +151,8 @@ h1 {
 .stat-grid,
 .references-grid,
 .gallery,
-.movie-meta {
+.movie-meta,
+.shop-grid {
   margin-top: 1.2rem;
 }
 
@@ -174,6 +175,61 @@ h1 {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 0.8rem;
+}
+
+.shop-grid {
+  display: grid;
+  gap: 0.9rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.shop-card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(89, 240, 255, 0.04);
+  overflow: hidden;
+}
+
+.shop-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-bottom: 1px solid var(--line);
+}
+
+.shop-card h3,
+.shop-card p,
+.shop-meta {
+  padding: 0 0.9rem;
+}
+
+.shop-card h3 {
+  margin-top: 0.7rem;
+}
+
+.shop-card p {
+  margin: 0.45rem 0 0.75rem;
+}
+
+.shop-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.9rem;
+}
+
+.shop-meta span {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.shop-meta button {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 0.35rem 0.8rem;
+  font-family: inherit;
 }
 
 .gallery img {
